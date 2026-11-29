@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { isLocale, LOCALES, type Locale } from "../../../lib/comparisons";
-import { INDEXABLE_LOCALES } from "../../../lib/indexing";
 import { BRAND_NAME } from "../../../lib/locales";
 import { canonicalSiteUrl } from "../../../lib/site-url";
 
@@ -66,14 +65,11 @@ export async function generateMetadata({
   return {
     title: `${content[locale].title} | ${BRAND_NAME}`,
     description: content[locale].description,
+    // Informacja prawna: dostępna dla użytkownika i crawlera, ale poza
+    // indeksem. Usuwamy też hreflang, żeby nie sugerować wersji do indeksacji.
+    robots: { index: false, follow: true },
     alternates: {
       canonical: canonicalSiteUrl(`/${locale}/disclaimer`),
-      languages: Object.fromEntries(
-        INDEXABLE_LOCALES.map((option) => [
-          option,
-          canonicalSiteUrl(`/${option}/disclaimer`),
-        ]),
-      ),
     },
   };
 }

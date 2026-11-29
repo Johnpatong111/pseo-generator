@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { isLocale, LOCALES, type Locale } from "../../../lib/comparisons";
-import { INDEXABLE_LOCALES } from "../../../lib/indexing";
 import { BRAND_NAME } from "../../../lib/locales";
 import { canonicalSiteUrl } from "../../../lib/site-url";
 
@@ -66,14 +65,12 @@ export async function generateMetadata({
   return {
     title: `${content[locale].title} | ${BRAND_NAME}`,
     description: content[locale].description,
+    // Strona prawna nie powinna konkurować w indeksie z porównaniami.
+    // Noindex + self-canonical; bez hreflang, bo wersje językowe nie są
+    // przeznaczone do indeksowania.
+    robots: { index: false, follow: true },
     alternates: {
       canonical: canonicalSiteUrl(`/${locale}/privacy`),
-      languages: Object.fromEntries(
-        INDEXABLE_LOCALES.map((option) => [
-          option,
-          canonicalSiteUrl(`/${option}/privacy`),
-        ]),
-      ),
     },
   };
 }

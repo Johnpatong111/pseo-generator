@@ -16,6 +16,8 @@ const copy = {
       ["Comparison framework", "Criteria are selected for the technologies being compared rather than treated as universal scores. A recommendation is conditional on workload, team experience, deployment constraints, and operating costs; there is no single winner for every project."],
       ["Code examples", "Examples use English identifiers and comments regardless of page language. They illustrate the same task on both sides of a comparison and may rely on project-specific clients, schemas, or environment configuration. Review and adapt them to your own security and production requirements before use."],
       ["Corrections", "Technology details can become outdated. Verify version-sensitive behavior with official documentation before making implementation or purchasing decisions."],
+      ["How a comparison is assembled", "Each page starts with a practical scenario, then compares criteria selected for those technologies. We separate factual capability, implementation effort, and operating cost. The verdict is conditional: it names the workload where one option is preferable and the cases where the other is a better fit."],
+      ["Editorial independence", "Comparisons are written for developers and are not sponsored by vendors. Links to primary documentation support verification but do not determine the outcome. When a claim is uncertain, we mark it as a limitation rather than presenting it as an independent benchmark. Corrections are reviewed and reflected in the page content."],
     ],
   },
   pl: {
@@ -28,6 +30,8 @@ const copy = {
       ["Ramy porównania", "Kryteria dobierane są do porównywanych technologii, a nie traktowane jako uniwersalny system punktacji. Rekomendacja zależy od obciążenia, doświadczenia zespołu, ograniczeń wdrożeniowych i kosztów utrzymania."],
       ["Przykłady kodu", "Przykłady używają angielskich nazw i komentarzy niezależnie od języka strony. Po obu stronach porównania ilustrują to samo zadanie i mogą wymagać klienta, schematu lub konfiguracji właściwej dla projektu. Przed użyciem sprawdź je i dostosuj do wymagań bezpieczeństwa oraz środowiska produkcyjnego."],
       ["Aktualizacje", "Szczegóły technologii mogą się dezaktualizować. Przed decyzją o implementacji lub zakupie sprawdź zachowanie zależne od wersji w oficjalnej dokumentacji."],
+      ["Jak powstaje porównanie", "Każda strona zaczyna się od praktycznego scenariusza, a następnie porównuje kryteria dobrane do tych technologii. Oddzielamy faktyczne możliwości, nakład wdrożeniowy i koszt utrzymania. Werdykt jest warunkowy: wskazuje obciążenie, przy którym jedna opcja jest lepsza, oraz przypadki, w których lepiej pasuje druga."],
+      ["Niezależność redakcyjna", "Porównania powstają dla programistów i nie są sponsorowane przez dostawców. Linki do dokumentacji źródłowej ułatwiają weryfikację, ale nie przesądzają o wyniku. Jeśli twierdzenie jest niepewne, oznaczamy je jako ograniczenie, a nie jako niezależny benchmark. Korygujemy treści po zgłoszeniach."],
     ],
   },
   es: {
@@ -40,6 +44,8 @@ const copy = {
       ["Marco comparativo", "Los criterios se eligen según las tecnologías comparadas, no como una puntuación universal. La recomendación depende de la carga de trabajo, la experiencia del equipo, las restricciones de despliegue y los costes operativos."],
       ["Ejemplos de código", "Los ejemplos utilizan identificadores y comentarios en inglés, independientemente del idioma de la página. Ambos lados ilustran la misma tarea y pueden depender de clientes, esquemas o configuración específicos del proyecto. Revísalos y adáptalos a tus requisitos de seguridad y producción antes de usarlos."],
       ["Actualizaciones", "Los detalles técnicos pueden quedar obsoletos. Comprueba el comportamiento dependiente de la versión en la documentación oficial antes de tomar decisiones."],
+      ["Cómo se elabora una comparativa", "Cada página parte de un escenario práctico y después compara criterios elegidos para esas tecnologías. Separamos la capacidad real, el esfuerzo de implementación y el coste operativo. El veredicto es condicional: indica la carga de trabajo en la que una opción es preferible y los casos en los que encaja mejor la otra."],
+      ["Independencia editorial", "Las comparativas se escriben para desarrolladores y no están patrocinadas por proveedores. Los enlaces a documentación primaria facilitan la verificación, pero no determinan el resultado. Cuando una afirmación es incierta, la marcamos como limitación en lugar de presentarla como un benchmark independiente. Las correcciones se revisan y se reflejan en el contenido."],
     ],
   },
   de: {
@@ -52,6 +58,8 @@ const copy = {
       ["Vergleichsrahmen", "Kriterien werden passend zu den verglichenen Technologien gewählt und nicht als universelle Punktzahl behandelt. Eine Empfehlung hängt von Arbeitslast, Team-Erfahrung, Bereitstellungsvorgaben und Betriebskosten ab."],
       ["Codebeispiele", "Beispiele verwenden unabhängig von der Seitensprache englische Bezeichner und Kommentare. Beide Seiten zeigen dieselbe Aufgabe und können projektspezifische Clients, Schemas oder Konfiguration benötigen. Vor der Verwendung sollten sie geprüft und an Sicherheits- und Produktionsanforderungen angepasst werden."],
       ["Aktualisierungen", "Technische Details können veralten. Prüfe versionsabhängiges Verhalten vor Implementierungs- oder Kaufentscheidungen in der offiziellen Dokumentation."],
+      ["Wie ein Vergleich entsteht", "Jede Seite beginnt mit einem praktischen Szenario und vergleicht anschließend Kriterien, die zu diesen Technologien passen. Wir trennen tatsächliche Fähigkeiten, Implementierungsaufwand und Betriebskosten. Das Urteil ist bedingt: Es nennt die Arbeitslast, für die eine Option besser geeignet ist, und die Fälle, in denen die andere besser passt."],
+      ["Redaktionelle Unabhängigkeit", "Vergleiche werden für Entwickler geschrieben und nicht von Anbietern gesponsert. Links zur Primärdokumentation erleichtern die Prüfung, bestimmen aber nicht das Ergebnis. Unsichere Aussagen kennzeichnen wir als Einschränkung statt als unabhängigen Benchmark. Korrekturen werden geprüft und im Seiteninhalt berücksichtigt."],
     ],
   },
   fr: {
@@ -64,6 +72,8 @@ const copy = {
       ["Cadre de comparaison", "Les critères sont choisis selon les technologies étudiées et ne constituent pas une note universelle. Une recommandation dépend de la charge, de l’expérience de l’équipe, des contraintes de déploiement et des coûts d’exploitation."],
       ["Exemples de code", "Les exemples utilisent des identifiants et commentaires en anglais, quelle que soit la langue de la page. Les deux options illustrent la même tâche et peuvent nécessiter des clients, schémas ou configurations propres au projet. Vérifiez-les et adaptez-les aux exigences de sécurité et de production avant utilisation."],
       ["Mises à jour", "Les détails techniques peuvent devenir obsolètes. Vérifiez les comportements dépendants de la version dans la documentation officielle avant toute décision."],
+      ["Comment un comparatif est élaboré", "Chaque page part d’un scénario concret, puis compare des critères choisis pour ces technologies. Nous distinguons les capacités réelles, l’effort de mise en œuvre et le coût d’exploitation. Le verdict est conditionnel : il précise la charge de travail pour laquelle une option est préférable et les cas où l’autre convient mieux."],
+      ["Indépendance éditoriale", "Les comparatifs sont rédigés pour les développeurs et ne sont pas sponsorisés par les fournisseurs. Les liens vers la documentation primaire facilitent la vérification mais ne déterminent pas le résultat. Une affirmation incertaine est signalée comme une limite, pas comme un benchmark indépendant. Les corrections sont examinées et intégrées au contenu."],
     ],
   },
 } satisfies Record<Locale, {

@@ -8,7 +8,9 @@ import { canonicalSiteUrl } from "../lib/site-url";
 
 export const dynamic = "force-static";
 
-const trustPages = ["methodology", "privacy", "disclaimer"] as const;
+// Strony prawne (privacy, disclaimer) są noindex i celowo nie trafiają do
+// sitemapy. Methodology pozostaje stroną zaufania i jest indeksowana.
+const trustPages = ["methodology"] as const;
 
 function lastModifiedFor(locale: string, slug: string): Date {
   try {

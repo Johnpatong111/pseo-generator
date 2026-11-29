@@ -14,6 +14,7 @@ import {
 } from "../../../lib/comparisons";
 import { INDEXABLE_LOCALES } from "../../../lib/indexing";
 import { BRAND_NAME } from "../../../lib/locales";
+import { MATRIX_GUIDE } from "../../../lib/matrix-guide";
 import { CATEGORY_IDS, categoryCopy, getComparisonCategories } from "../../../lib/taxonomy";
 import { absoluteSiteUrl, canonicalSiteUrl } from "../../../lib/site-url";
 
@@ -189,6 +190,7 @@ export default async function MatrixPage({ params }: MatrixPageProps) {
     CATEGORY_IDS.map((id) => [id, categoryCopy[locale][id].name]),
   ) as Record<(typeof CATEGORY_IDS)[number], string>;
   const text = pageCopy[locale];
+  const guide = MATRIX_GUIDE[locale];
 
   return (
     <main className="mx-auto min-h-[70vh] w-full max-w-7xl px-4 py-8 sm:px-8 sm:py-12 lg:py-16">
@@ -209,6 +211,19 @@ export default async function MatrixPage({ params }: MatrixPageProps) {
         pairs={pairs}
         categoryNames={categoryNames}
       />
+      <section className="mt-12 border-t border-slate-200 pt-8 dark:border-slate-800">
+        <h2 className="text-2xl font-semibold tracking-tight text-slate-950 dark:text-white">
+          {guide.heading}
+        </h2>
+        <div className="mt-6 grid gap-6 md:grid-cols-2">
+          {guide.sections.map(([heading, body]) => (
+            <section key={heading} className="rounded-xl border border-slate-200 p-5 dark:border-slate-800">
+              <h3 className="text-base font-semibold text-slate-900 dark:text-white">{heading}</h3>
+              <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-300">{body}</p>
+            </section>
+          ))}
+        </div>
+      </section>
     </main>
   );
 }
